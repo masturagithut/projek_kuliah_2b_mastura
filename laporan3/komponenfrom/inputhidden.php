@@ -1,0 +1,1 @@
+<INPUT TYPE=HIDDEN NAME=name VALUE=value>

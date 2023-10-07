@@ -1,0 +1,1 @@
+<textarea name=name cols=# colums rows=# rows>content</textarea>

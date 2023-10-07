@@ -1,0 +1,1 @@
+<INPUT TYPE=FILE NAME=name ACCEPT=mime type list>
