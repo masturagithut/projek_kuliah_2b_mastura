@@ -1,0 +1,35 @@
+no 2 a dan b
+//create database
+MySQL [(none)]> create database db_saya;
+Query OK, 1 row affected (0.014 sec)
+
+//create table
+MySQL [(none)]> use db_saya;
+Database changed
+MySQL [db_saya]> create table liga(
+    -> kode varchar(3) not null,
+    -> negara varchar(13),
+    -> champion int,
+    -> primary key(kode)
+    -> );
+Query OK, 0 rows affected (0.033 sec)
+
+//insert data
+MySQL [db_saya]> insert into liga values ("jer","jerman",4),("spa","spanyol",4);
+Query OK, 2 rows affected (0.018 sec)
+Records: 2  Duplicates: 0  Warnings: 0
+
+MySQL [db_saya]> insert into liga values ("ing","inggris",3),("bel","belanda",3);
+Query OK, 2 rows affected (0.003 sec)
+Records: 2  Duplicates: 0  Warnings: 0
+
+MySQL [db_saya]> select * from liga;
++------+---------+----------+
+| kode | negara  | champion |
++------+---------+----------+
+| bel  | belanda |        3 |
+| ing  | inggris |        3 |
+| jer  | jerman  |        4 |
+| spa  | spanyol |        4 |
++------+---------+----------+
+4 rows in set (0.001 sec)
