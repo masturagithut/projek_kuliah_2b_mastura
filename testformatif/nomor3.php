@@ -25,7 +25,6 @@ for ($i = 0; $i < 2; $i++) {
     }
 }
 
-
 // Menampilkan hasil penjumlahan matriks
 echo "Hasil Penjumlahan Matriks:<br>";
 for ($i = 0; $i < 2; $i++) {

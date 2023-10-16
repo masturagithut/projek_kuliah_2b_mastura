@@ -5,8 +5,7 @@
 
     // Perkalian
     $hasil = $bilangan1 * $bilangan2;
-
-    
+  
     echo "$bilangan1 x $bilangan2 = $hasil";
 ?>
 

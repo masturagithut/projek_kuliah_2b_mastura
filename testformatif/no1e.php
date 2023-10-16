@@ -6,6 +6,5 @@
     // Penggabungan Kata
     $gabung = $kata1 . " " . $kata2;
 
-    
     echo "kata '$kata1' dan '$kata2' digabung menjadi $gabung";
 ?>

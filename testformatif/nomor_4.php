@@ -16,7 +16,6 @@ $val3 = 20;
 
 $max = maxValue($val1, $val2, $val3);
 
-
 echo "Nilai maksimum adalah $max";
 
 ?>
