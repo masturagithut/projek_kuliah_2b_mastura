@@ -5,6 +5,7 @@ $matrix1 = array(
     array(3, 4)
 );
 
+
 // Matriks kedua
 $matrix2 = array(
     array(5, 6),
