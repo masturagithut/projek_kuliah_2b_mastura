@@ -10,6 +10,7 @@
         <input type="text" name="angka1" required><br><br>
 
         <label>Pilih Operasi: </label>
+        
         <select name="operasi" required>
             <option value="penjumlahan">+</option>
             <option value="pengurangan">-</option>

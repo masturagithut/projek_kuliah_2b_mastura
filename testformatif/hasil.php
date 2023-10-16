@@ -12,6 +12,7 @@
         $angka2 = $_GET['angka2'];
         $operasi = $_GET['operasi'];
 
+        
         switch ($operasi) {
             case 'penjumlahan':
                 $hasil = $angka1 + $angka2;

@@ -6,6 +6,7 @@
     // Sisa Pembagian
     $sisa = $bilangan1 % $bilangan2;
 
+    
     echo "bilangan sisa hasil bagi $bilangan1 dibagi $bilangan2 adalah $sisa";
 ?>
 

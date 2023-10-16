@@ -18,6 +18,7 @@ function selesaikanDeret($n) {
     return $deret;
 }
 
+
 $n = 7; // Ganti dengan jumlah angka yang ingin Anda tampilkan
 $deretHasil = selesaikanDeret($n);
 
