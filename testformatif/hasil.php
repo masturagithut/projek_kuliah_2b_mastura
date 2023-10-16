@@ -4,6 +4,7 @@
     <title>Hasil Kalkulasi</title>
 </head>
 <body>
+    
     <h1>Hasil Kalkulasi</h1>
     <?php
     if(isset($_GET['angka1']) && isset($_GET['angka2']) && isset($_GET['operasi'])) {
