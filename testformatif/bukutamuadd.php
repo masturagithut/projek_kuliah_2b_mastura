@@ -11,7 +11,7 @@
         $nama = $_POST["nama"];
         $email = $_POST["email"];
         $komentar = $_POST["komentar"];
-        $conn = mysqli_connect ("localhost","root","","db_belajar")
+        $conn = mysqli_connect ("localhost","root","","db_saya")
         or die ("koneksi gagal");
         echo "Nama : $nama <br>";
         echo "Email : $email <br>";

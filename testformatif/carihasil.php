@@ -10,7 +10,7 @@
     <?php
         $kolom = $_POST['kolom']; // Remove the $ sign here
         $cari = $_POST['cari']; // Remove the $ sign here
-        $conn = mysqli_connect("localhost", "root", "", "db_belajar");
+        $conn = mysqli_connect("localhost", "root", "", "db_saya");
         $hasil = mysqli_query($conn, "SELECT * FROM bukutamu WHERE $kolom LIKE '$cari'");
 
         $jumlah = mysqli_num_rows($hasil);
