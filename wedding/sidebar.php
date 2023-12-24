@@ -18,23 +18,33 @@
                             <div class="offcanvas-body">
                                 <ul class="navbar-nav nav-pills flex-column justify-content-end flex-grow-1">
                                     <li class="nav-item">
-                                        <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='home') ? 'active link-light' : 'link-dark' ; ?>  " aria-current="page" href="home"><i class="bi bi-house-door"></i> Dashboard</a>
+                                        <a class="nav-link ps-2 <?php echo ((isset($_GET['x']) && $_GET['x']=='home')  || !isset($_GET['x'])) ? 'active link-light' : 'link-dark' ; ?>  " aria-current="page" href="home"><i class="bi bi-house-door"></i> Dashboard</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='riwayat') ? 'active link-light' : 'link-dark' ; ?>" href="riwayat"><i class="bi bi-journal-bookmark-fill"></i> Riwayat Pemesanan</a>
+                                        <a class="nav-link ps-2 <?php echo ((isset($_GET['x']) && $_GET['x']=='menu')  || !isset($_GET['x'])) ? 'active link-light' : 'link-dark' ; ?>  " aria-current="page" href="menu"><i class="bi bi-house-door"></i> Daftar pelaminan</a>
                                     </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-2 <?php echo ((isset($_GET['x']) && $_GET['x']=='katmenu')  || !isset($_GET['x'])) ? 'active link-light' : 'link-dark' ; ?>  " aria-current="page" href="katmenu"><i class="bi bi-bookmark-heart"></i> kategori menu</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='order') ? 'active link-light' : 'link-dark' ; ?>" href="order"><i class="bi bi-journal-bookmark-fill"></i> Riwayat Pemesanan</a>
+                                    </li>
+                                    <?php if($hasil['level']==1) {?>
                                     <li class="nav-item">
                                         <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='informasi') ? 'active link-light' : 'link-dark' ; ?>" href="informasi"><i class="bi bi-person-badge"></i> Informasi Pelanggan</a>
                                     </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='paket') ? 'active link-light' : 'link-dark' ; ?>" href="paket"><i class="bi bi-pass-fill"></i> Paket Pelaminan</a>
-                                    </li>
+                                    <?php }?>
                                     <li class="nav-item">
                                         <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='kalender') ? 'active link-light' : 'link-dark' ; ?>" href="kalender"><i class="bi bi-calendar2-heart"></i> Kalender interaktif</a>
+                                    </li>
+                                    <?php if($hasil['level']==1) {?>
+                                    <li class="nav-item">
+                                        <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='user') ? 'active link-light' : 'link-dark' ; ?>" href="user"><i class="bi bi-pass-fill"></i> User</a>
                                     </li>
                                     <li class="nav-item">
                                         <a class="nav-link ps-2 <?php echo (isset($_GET['x']) && $_GET['x']=='report') ? 'active link-light' : 'link-dark' ; ?>" href="report"><i class="bi bi-person-lines-fill"></i> Report</a>
                                     </li>
+                                    <?php }?>
                                     
                                     </a>
                                     </li>

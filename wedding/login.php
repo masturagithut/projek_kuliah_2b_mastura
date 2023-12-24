@@ -1,3 +1,9 @@
+<?php
+// session_start();
+if (!empty($_SESSION['username_weddingup'])) {
+    header('location:home');
+}
+?>
 <!doctype html>
 <html lang="en" data-bs-theme="auto">
 
@@ -9,7 +15,7 @@
     <meta name="description" content="">
     <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
     <meta name="generator" content="Hugo 0.118.2">
-    <title>Signin Template · Bootstrap v5.3</title>
+    <title>WeddingUp - Aplikasi pencatatan pemesanan pelaminan</title>
 
     <link rel="canonical" href="https://getbootstrap.com/docs/5.2/examples/sign-in/">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
@@ -17,7 +23,7 @@
 
     <style>
         body {
-            background-image: url('img/2.jpg');
+            background-image: url('imgbg/2.jpg');
             /* Replace 'path-to-your-image.jpg' with the actual path to your image */
             background-size: cover;
             background-position: center;
@@ -169,66 +175,81 @@
     </div>
 
 </body class="text-center">
- 
-    <main class="form-signin w-100 m-auto">
-        <form class="needs-validation" novalidate>
-            <div class="d-flex justify-content-center">
-                <i class="bi bi-house-heart-fill fs-1"></i>
-            </div>
-            <div class="d-flex justify-content-center">
-                <h1 class="h3 mb-3 fw-normal">Please login</h1>
-            </div>
 
-            <div class="form-floating">
-                <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" required>
-                <label for="floatingInput">Email address</label>
-                <div class="invalid-feedback">
-                    masukkan email yang valid.
-                </div>
-            </div>
-            <div class="form-floating">
-                <input type="password" class="form-control" id="floatingPassword" placeholder="Password" required>
-                <label for="floatingPassword">Password</label>
-                <div class="invalid-feedback">
-                    masukkan password.
-                </div>
-            </div>
+<main class="form-signin w-100 m-auto">
+    <form class="needs-validation" novalidate action="proses/proses_login.php" method="POST">
+        <div class="d-flex justify-content-center">
+            <i class="bi bi-house-heart-fill fs-1"></i>
+        </div>
+        <div class="d-flex justify-content-center">
+            <h1 class="h3 mb-3 fw-normal">Please login</h1>
+        </div>
 
-            <div class="form-check text-start my-3">
-                <input class="form-check-input" type="checkbox" value="remember-me" id="flexCheckDefault">
-                <label class="form-check-label" for="flexCheckDefault">
-                    Remember me
-                </label>
+        <div class="form-floating">
+            <input name="username" type="email" class="form-control" id="floatingInput" placeholder="name@example.com" required>
+            <label for="floatingInput">Email address</label>
+            <div class="invalid-feedback">
+                masukkan email yang valid.
             </div>
-            <button class="btn btn-secondary w-100 py-2" type="submit">login</button>
+        </div>
+        <div class="form-floating">
+            <input name="password" type="password" class="form-control" id="floatingPassword" placeholder="Password" required>
+            <label for="floatingPassword">Password</label>
+            <div class="invalid-feedback">
+                masukkan password.
+            </div>
+        </div>
+
+        <div class="form-check text-start my-3">
+            <input class="form-check-input" type="checkbox" value="remember-me" id="flexCheckDefault">
+            <label class="form-check-label" for="flexCheckDefault">
+                Remember me
+            </label>
+        </div>
+        <button class="btn btn-secondary w-100 py-2" type="submit" name="submit_validate" value="abc">login</button>
+        <div class="d-flex justify-content-center">
             <div class="d-flex justify-content-center">
                 <p class="mt-5 mb-2  text-body-secondary">&copy; 2023–2024</p>
             </div>
-        </form>
-    </main>
-    
+        </div>
 
-    <script>
-        // Example starter JavaScript for disabling form submissions if there are invalid fields
-        (() => {
-            'use strict'
+        <!-- Teks tambahan di bawah username -->
+        <div class="d-flex justify-content-center">
+            <div class="d-flex justify-content-center">
+                <p class="mt-2 mb-2 text-body-primary">Username:admin@admin.com</p>
+            </div>
+        </div>
 
-            // Fetch all the forms we want to apply custom Bootstrap validation styles to
-            const forms = document.querySelectorAll('.needs-validation')
+        <div class="d-flex justify-content-center">
+            <div class="d-flex justify-content-center">
+                <p class="mt-2 mb-2 text-body-primary">Username:password</p>
+            </div>
+        </div>
+    </form>
+</main>
 
-            // Loop over them and prevent submission
-            Array.from(forms).forEach(form => {
-                form.addEventListener('submit', event => {
-                    if (!form.checkValidity()) {
-                        event.preventDefault()
-                        event.stopPropagation()
-                    }
 
-                    form.classList.add('was-validated')
-                }, false)
-            })
-        })()
-    </script>
+<script>
+    // Example starter JavaScript for disabling form submissions if there are invalid fields
+    (() => {
+        'use strict'
+
+        // Fetch all the forms we want to apply custom Bootstrap validation styles to
+        const forms = document.querySelectorAll('.needs-validation')
+
+        // Loop over them and prevent submission
+        Array.from(forms).forEach(form => {
+            form.addEventListener('submit', event => {
+                if (!form.checkValidity()) {
+                    event.preventDefault()
+                    event.stopPropagation()
+                }
+
+                form.classList.add('was-validated')
+            }, false)
+        })
+    })()
+</script>
 </body>
 
 </html>
